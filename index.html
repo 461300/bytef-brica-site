@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>ByteFábrica Software</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to bottom, #0a192f, #020617);
+    color: white;
+}
+
+header {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+.pagina {
+    display: none;
+    padding: 60px;
+    line-height: 1.7;
+}
+
+.ativa {
+    display: block;
+}
+
+h2 {
+    color: #3b82f6;
+}
+
+h3 {
+    margin-top: 30px;
+    color: #60a5fa;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+
+</style>
+
+<script>
+function abrirPagina(pagina) {
+    let paginas = document.querySelectorAll(".pagina");
+    paginas.forEach(p => p.classList.remove("ativa"));
+    document.getElementById(pagina).classList.add("ativa");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" width="120">
+    <h1>ByteFábrica Software</h1>
+
+    <nav>
+        <a onclick="abrirPagina('home')">Início</a>
+        <a onclick="abrirPagina('sobre')">Sobre</a>
+        <a onclick="abrirPagina('servicos')">Serviços</a>
+        <a onclick="abrirPagina('contato')">Contato</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="pagina ativa">
+    <h2>Apresentação Corporativa</h2>
+
+    <p>
+    A ByteFábrica Software é uma organização orientada à excelência operacional em Tecnologia da Informação,
+    especializada no gerenciamento de infraestrutura, suporte técnico corporativo e segurança da informação.
+    Atuamos com foco na entrega de serviços críticos, garantindo alta disponibilidade, desempenho e continuidade
+    dos ambientes tecnológicos empresariais.
+    </p>
+
+    <p>
+    Nosso modelo de atuação é fundamentado em frameworks internacionais como ITIL (Information Technology
+    Infrastructure Library) e COBIT (Control Objectives for Information and Related Technologies), permitindo
+    a padronização de processos, controle de mudanças e gestão eficiente dos serviços de TI.
+    </p>
+
+    <p>
+    A empresa opera com base em contratos de nível de serviço (SLA), estabelecendo métricas claras de desempenho,
+    tempos de resposta e resolução, garantindo previsibilidade e transparência para os clientes. Em cenários
+    críticos, adotamos estratégias de contingência e planos de continuidade de negócios (BCP), minimizando
+    impactos operacionais e financeiros.
+    </p>
+
+    <p>
+    Nosso compromisso é fornecer soluções tecnológicas robustas, alinhadas às necessidades estratégicas dos
+    clientes, promovendo inovação, segurança e eficiência operacional em todos os níveis da organização.
+    </p>
+</div>
+
+<!-- SOBRE -->
+<div id="sobre" class="pagina">
+    <h2>Sobre a Empresa</h2>
+
+    <h3>Histórico Organizacional</h3>
+    <p>
+    A ByteFábrica Software surgiu com a proposta de atender a crescente demanda por serviços especializados
+    em infraestrutura e suporte técnico. Desde sua criação, a empresa vem evoluindo seus processos internos
+    e ampliando seu portfólio de serviços, acompanhando as transformações tecnológicas do mercado.
+    </p>
+
+    <h3>Governança de TI</h3>
+    <p>
+    A organização adota práticas de governança baseadas em COBIT, garantindo alinhamento estratégico entre
+    a área de tecnologia e os objetivos de negócio. Isso inclui gestão de riscos, controle de investimentos
+    e monitoramento contínuo dos ativos tecnológicos.
+    </p>
+
+    <h3>Gestão de Serviços (ITIL)</h3>
+    <p>
+    Os processos internos são estruturados com base no ITIL, incluindo gestão de incidentes, problemas,
+    mudanças e configuração. Essa abordagem garante maior controle operacional, rastreabilidade e melhoria
+    contínua dos serviços prestados.
+    </p>
+
+    <h3>Missão</h3>
+    <p>
+    Prover soluções tecnológicas eficientes, seguras e escaláveis, garantindo a continuidade dos negócios
+    e a satisfação dos clientes.
+    </p>
+
+    <h3>Visão</h3>
+    <p>
+    Tornar-se referência em serviços de TI, reconhecida pela qualidade, confiabilidade e inovação.
+    </p>
+
+    <h3>Valores</h3>
+    <p>
+    Ética profissional, compromisso com resultados, foco no cliente, segurança da informação e melhoria contínua.
+    </p>
+
+    <h3>Compliance e LGPD</h3>
+    <p>
+    A ByteFábrica Software atua em conformidade com a Lei Geral de Proteção de Dados (LGPD), implementando
+    controles rigorosos de acesso, criptografia e auditoria de sistemas, garantindo a proteção das informações
+    sensíveis dos clientes.
+    </p>
+</div>
+
+<!-- SERVIÇOS -->
+<div id="servicos" class="pagina">
+    <h2>Portfólio de Serviços</h2>
+
+    <h3>Service Desk</h3>
+    <p>
+    Central de atendimento técnico responsável pelo registro, categorização e resolução de incidentes.
+    Utilizamos ferramentas de ITSM para garantir rastreabilidade e cumprimento de SLA.
+    </p>
+
+    <h3>Infraestrutura e Redes</h3>
+    <p>
+    Gerenciamento de servidores, redes, cabeamento estruturado e ativos de TI, garantindo estabilidade
+    e desempenho dos sistemas corporativos.
+    </p>
+
+    <h3>Segurança da Informação</h3>
+    <p>
+    Implementação de políticas de segurança, controle de acesso, monitoramento e resposta a incidentes,
+    protegendo dados contra ameaças internas e externas.
+    </p>
+
+    <h3>SLA - Acordo de Nível de Serviço</h3>
+    <p>
+    • Alta: resposta em até 5 minutos | solução em até 30 minutos <br>
+    • Média: resposta em até 15 minutos | solução em até 2 horas <br>
+    • Baixa: resposta em até 1 hora | solução em até 24 horas
+    </p>
+
+    <h3>Continuidade de Negócios</h3>
+    <p>
+    Implementação de planos de contingência, backup e recuperação de desastres (DRP), garantindo que os serviços
+    permaneçam disponíveis mesmo em situações críticas.
+    </p>
+</div>
+
+<!-- CONTATO -->
+<div id="contato" class="pagina">
+    <h2>Contato Corporativo</h2>
+
+    <p>Email: contatobytefrabrica@gmail.com</p>
+    <p>Telefone: (11) 98888-7777</p>
+
+    <p>
+    Nossa equipe está disponível para atendimento técnico especializado, abertura de chamados e suporte
+    corporativo. Trabalhamos com foco em agilidade, transparência e qualidade no atendimento.
+    </p>
+</div>
+
+<a href="https://wa.me/5511988887777" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 ByteFábrica Software - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
